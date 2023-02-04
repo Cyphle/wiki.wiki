@@ -2,7 +2,6 @@
 
 # [AWS](https://github.com/Cyphle/wiki/wiki/AWS)
 
-## AWS Developer
 * [IAM](https://github.com/Cyphle/wiki/wiki/AWS_IAM)
 * [Budget](https://github.com/Cyphle/wiki/wiki/AWS_Budget)
 * [EC2](https://github.com/Cyphle/wiki/wiki/AWS_EC2)
@@ -22,8 +21,6 @@
 * [Quotas](https://github.com/Cyphle/wiki/wiki/AWS_Quotas)
 * [API Request Signing](https://github.com/Cyphle/wiki/wiki/AWS_APIRequestSigning)
 * [CloudFront](https://github.com/Cyphle/wiki/wiki/AWS_CloudFront)
-
-## AWS Solution Architecte
 
 # [Terraform](https://github.com/Cyphle/wiki/wiki/Terraform)
 
