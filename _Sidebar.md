@@ -12,3 +12,11 @@
 # [Terraform](https://github.com/Cyphle/wiki/wiki/Terraform)
 
 # Kubernetes
+
+# [Linux](https://github.com/Cyphle/wiki/wiki/Linux)
+
+# [Vim](https://github.com/Cyphle/wiki/wiki/Vim)
+
+# [IntelliJ](https://github.com/Cyphle/wiki/wiki/IntelliJ)
+
+# [Visual Code](https://github.com/Cyphle/wiki/wiki/VisualCode)
