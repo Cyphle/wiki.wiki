@@ -6,17 +6,17 @@ Installation : https://developer.hashicorp.com/terraform/downloads
 
 ## Commandes
 
-* terraform init
+``` terraform init ```
 Initialise le projet avec les informations du provider utilisé dans les scripts
 
-* terraform plan
+``` terraform plan ```
 Lance un dry-run des scripts
 
-* terraform apply
+``` terraform apply ```
 Applique les scripts
 
-* terraform graph
+``` terraform graph ```
 Display dependency graph of deployment
 
-* terraform destroy
+``` terraform destroy ```
 Clean up everything in the script
