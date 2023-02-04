@@ -3,9 +3,9 @@
 # [AWS](https://github.com/Cyphle/wiki/wiki/AWS)
 
 ## AWS Developer
-* [IAM](https://github.com/Cyphle/wiki/wiki/AWS_IAM)
-* [Budget](https://github.com/Cyphle/wiki/wiki/Budget)
-* [EC2](https://github.com/Cyphle/wiki/wiki/EC2)
+* [IAM](https://github.com/Cyphle/wiki/wiki/AWS_Dev_IAM)
+* [Budget](https://github.com/Cyphle/wiki/wiki/AWS_Dev_Budget)
+* [EC2](https://github.com/Cyphle/wiki/wiki/AWS_Dev_EC2)
 
 ## AWS Solution Architecte
 
