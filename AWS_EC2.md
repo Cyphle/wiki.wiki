@@ -28,3 +28,8 @@ Ce sont des VM
     * Can retrieve iam role name but not iam policy
     * Metadata = info about ec2
     * Userdata = launch script
+
+## EC2 Instance Store
+* Hardware disk attached to physical server for better IO perf
+* It is ephemeral
+* Lost when EC2 is stopped
