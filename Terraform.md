@@ -20,3 +20,7 @@ Display dependency graph of deployment
 
 ``` terraform destroy ```
 Clean up everything in the script
+
+# Notes
+
+Les fichiers .tfstate conservent l'état courant des infras gérées par Terraform. Afin de travailler en équipe et qu'il n'y ait pas de conflits avec les states, il faut paramétrer un backend Terraform partagé où sont stockés les états.
