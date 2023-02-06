@@ -42,15 +42,66 @@ CD : Continuous deploymet
 
 # CodeDeploy
 
-* Deploying to EC2 (not Beanstalk)
-
-# CodeStar
-
-* Manage software development activities
-
-# CodeArtifact
-
-* To store librairies
+* Deploying to EC2 (not Beanstalk) or on premise
+* Ways to handle deployments : Ansible, Terraform, Chef, Puppet, ... but can also use AWS CodeDeploy
+* Server must run CodeDeploy Agent
+* Need appspec.yml file at root in code source to tell how to deploy
+* Code is pulled from S3 or Github
+* Components
+    * Application: a unique name functions as a container (revision, config, ...)
+    * Compute plateform EC2/on premise, lambda, ECS
+    * Configuration
+        * EC2/On premise: specify min healthy instances
+        * AWS Lambda/ECS : specify how traffic is routed
+    * Deploymeng group
+        * group of tagged EC2 instances
+        * allow to deploy gradually
+    * Deployment type
+        * In-place : for EC2/On premise. basic deployment. Stop, deploy, start
+        * Glue/Green : EC2, lambda, ECS
+    * IAM instance profile
+        * give EC2 instances the permissions to access S3 or Github
+    * Application revision
+        * application code + appspec.yml
+    * Service role : IAM role to perform operations on EC2, ASG, ELB, ...
+    * Target revision: most recent revision you want to deploy to a group
+* appspec.yml
+    * files: how to source and copy source code to filsystem (source and destination)
+    * hooks: instructions to deploy new version. Order of hooks:
+        * ApplicationStop
+        * DownloadBundle
+        * BeforeInstall
+        * Install
+        * AfterInstall
+        * ApplicationStart
+        * ValidateService (important hook to check deployment)
+        * Hooks can launch sh scripts
+* Deployment configuration
+    * Types
+        * One at a time: one EC2 at a time. If one instance fails, deployment stops
+        * Halt at a time: 50% then 50%
+        * All at once
+        * Custom: ex: min healthy host = 75%
+    * Failures:
+        * EC2 how many EC2 fails to say failed
+        * To rollback, redeploy old deployment or enable auto rollback for failures
+* Deployment groups
+    * Tagged EC2
+    * ASG
+    * Mix ASG and tags
+    * CUstomization in scripts with DEPLOYMENT_GROUP_NAME env var
+* It is the instance which pulls the code from S3 and not CodeDeploy
+* To deploy in ASG
+    * In-place: automatically update instances created by ASG
+    * Blue/Green: 
+        * a new ASG is created. 
+        * choose how long to keep old instances in old ASG. 
+        * must be using an ELB
+* Rollback & redeploy
+    * Automatically: when fails, cloudwatch alarm
+    * Manually
+    * Can be disabled
+    * CodeDeploy redeploy last known working version. It is a new deployment not a restore
 
 # CodeGuru
 
