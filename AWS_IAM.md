@@ -16,3 +16,5 @@ Il permet de gérer
 * To test policies : 
 	* use AWS policy simulator
 	* Use the CLI : --dry-run on some commands (ex : aws ec2 run-instances --dry-run --image-id ami-ID --instance-type t2.micro) to decode authorization errors use STS aws decode or add DecodeAuthorizationMessages permission in STS or sts decode-authorization-message command
+* STS : Security Token Service
+	* Allow to generate temporary tokens to access resources

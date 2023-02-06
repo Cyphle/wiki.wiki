@@ -1,5 +1,7 @@
 # What is S3
 
+Pour Simple Storage Service.
+
 Solution de stockage d'objets au niveau région.
 
 Il s'agit d'une des plus anciennes offres d'AWS. C'est une solution au coeur de beaucoup d'autres et d'architectures.
