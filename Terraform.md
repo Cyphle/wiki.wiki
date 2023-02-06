@@ -25,17 +25,21 @@ Installation : https://developer.hashicorp.com/terraform/downloads
         - Then use terraform init -backend-config=backend.hcl
     * Une autre solution est d'utiliser Terragrunt
 
+### Terraform plan
 ``` terraform plan ```
-Lance un dry-run des scripts
+* Lance un dry-run des scripts
 
+### Terraform apply
 ``` terraform apply ```
-Applique les scripts
+* Applique les scripts
 
+### Terraform graph
 ``` terraform graph ```
-Display dependency graph of deployment
+* Display dependency graph of deployment
 
+### Terraform destroy
 ``` terraform destroy ```
-Clean up everything in the script
+* Clean up everything in the script
 
 ## Notes
 
