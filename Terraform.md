@@ -41,10 +41,31 @@ Installation : https://developer.hashicorp.com/terraform/downloads
 ``` terraform destroy ```
 * Clean up everything in the script
 
+### Terraform workspace
+``` terraform workspace ```
+* Permet de basculer entre workspaces
+
+``` terraform workspace show ```
+* Permet de voir le workspace courant
+
 ## State
 
 * Les fichiers .tfstate conservent l'état courant des infras gérées par Terraform. 
 * Afin de travailler en équipe et qu'il n'y ait pas de conflits avec les states, il faut paramétrer un backend Terraform partagé où sont stockés les états.
+
+## Isolation
+
+* Il faut pouvoir isoler la configuration des différents environnements.
+
+### Workspaces
+
+* Via workspaces: pour des tests rapides et isolées avec la même configuration
+* Permet de gérer des états différents par workspace.
+* Par défaut, travaille avec le workspace "default"
+
+### File layout
+
+* Via file layout: pour de la prod. Séparation forte envtre environnements
 
 ## Notes
 
