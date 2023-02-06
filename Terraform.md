@@ -6,9 +6,23 @@ Installation : https://developer.hashicorp.com/terraform/downloads
 
 ## Commandes
 
+### Terraform init
 ``` terraform init ```
-Initialise le projet avec les informations du provider utilisé dans les scripts
-
+* Initialise le projet avec les informations du provider utilisé dans les scripts
+* Paramètres
+    * -backend-config=<file>: permet de passer une configuration partielle de backend
+* La configuration des backends ne permet pas l'utilisation de variables. Solution
+    * Utiliser des partial configurations
+    * Ne pas mettre certains paramètres et les passer via -backend-config command line arguments when calling terraform init
+    * Exemple
+        # backend.hcl
+        bucket = "s3_bucket_name"
+        region = "aws_region"
+        dynamodb_table = "table_name"
+        encrypt = true
+        # Then use terraform init -backend-config=backend.hcl
+    * Une autre solution est d'utiliser Terragrunt
+    
 ``` terraform plan ```
 Lance un dry-run des scripts
 
@@ -21,6 +35,7 @@ Display dependency graph of deployment
 ``` terraform destroy ```
 Clean up everything in the script
 
-# Notes
+## Notes
 
-Les fichiers .tfstate conservent l'état courant des infras gérées par Terraform. Afin de travailler en équipe et qu'il n'y ait pas de conflits avec les states, il faut paramétrer un backend Terraform partagé où sont stockés les états.
+* Les fichiers .tfstate conservent l'état courant des infras gérées par Terraform. Afin de travailler en équipe et qu'il n'y ait pas de conflits avec les states, il faut paramétrer un backend Terraform partagé où sont stockés les états.
+* Modules are used to reuse Terraform code
