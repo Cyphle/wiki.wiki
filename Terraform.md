@@ -15,14 +15,16 @@ Installation : https://developer.hashicorp.com/terraform/downloads
     * Utiliser des partial configurations
     * Ne pas mettre certains paramètres et les passer via -backend-config command line arguments when calling terraform init
     * Exemple
-        # backend.hcl
+        - backend.hcl
+        ```
         bucket = "s3_bucket_name"
         region = "aws_region"
         dynamodb_table = "table_name"
         encrypt = true
-        # Then use terraform init -backend-config=backend.hcl
+        ```
+        - Then use terraform init -backend-config=backend.hcl
     * Une autre solution est d'utiliser Terragrunt
-    
+
 ``` terraform plan ```
 Lance un dry-run des scripts
 
