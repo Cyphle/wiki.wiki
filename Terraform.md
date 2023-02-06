@@ -41,7 +41,12 @@ Installation : https://developer.hashicorp.com/terraform/downloads
 ``` terraform destroy ```
 * Clean up everything in the script
 
+## State
+
+* Les fichiers .tfstate conservent l'état courant des infras gérées par Terraform. 
+* Afin de travailler en équipe et qu'il n'y ait pas de conflits avec les states, il faut paramétrer un backend Terraform partagé où sont stockés les états.
+
 ## Notes
 
-* Les fichiers .tfstate conservent l'état courant des infras gérées par Terraform. Afin de travailler en équipe et qu'il n'y ait pas de conflits avec les states, il faut paramétrer un backend Terraform partagé où sont stockés les états.
+
 * Modules are used to reuse Terraform code
