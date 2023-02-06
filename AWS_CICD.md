@@ -102,7 +102,3 @@ CD : Continuous deploymet
     * Manually
     * Can be disabled
     * CodeDeploy redeploy last known working version. It is a new deployment not a restore
-
-# CodeGuru
-
-* Automated code reviews

@@ -29,6 +29,7 @@
 * [CodeCommit](https://github.com/Cyphle/wiki/wiki/AWS_CodeCommit)
 * [CodeArtifact](https://github.com/Cyphle/wiki/wiki/AWS_CodeArtifact)
 * [CodeStar](https://github.com/Cyphle/wiki/wiki/AWS_CodeStar)
+* [CodeGuru](https://github.com/Cyphle/wiki/wiki/AWS_CodeGuru)
 
 # [Terraform](https://github.com/Cyphle/wiki/wiki/Terraform)
 
