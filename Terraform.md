@@ -48,6 +48,15 @@ Installation : https://developer.hashicorp.com/terraform/downloads
 ``` terraform workspace show ```
 * Permet de voir le workspace courant
 
+``` terraform workspace new <workspace_name> ```
+* Créer un workspace
+
+``` terraform workspace list ```
+* Liste les workspaces
+
+``` terraform workspace select <workspace_name> ```
+* Bascule sur le workspace workspace_name
+
 ## State
 
 * Les fichiers .tfstate conservent l'état courant des infras gérées par Terraform. 
@@ -62,6 +71,7 @@ Installation : https://developer.hashicorp.com/terraform/downloads
 * Via workspaces: pour des tests rapides et isolées avec la même configuration
 * Permet de gérer des états différents par workspace.
 * Par défaut, travaille avec le workspace "default"
+* Cela va créer des fichiers tfstate différents par workspace
 
 ### File layout
 
