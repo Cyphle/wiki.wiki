@@ -105,6 +105,7 @@ To import
 ```
 !ImportValue <Output_Name>
 ```
+* Outputs must have unique name within a region
 
 # Conditions
 
