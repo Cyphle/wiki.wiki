@@ -126,3 +126,87 @@ Resources:
         Type: "AWS::EC2::VolumeAttachment"
         Condition: CreateProdResources
 ```
+
+# Intrisic Functions
+
+* Use function without 'Fn::' but with '!' like '!Ref'
+* Fn::Ref
+    * Reference a parameter then returns value of parameter
+    * Reference resource then returns physical ID of resource
+```
+!Ref <stuffs>
+```
+* Fn::GetAtt
+    * Attributes are attached to resources
+    * Know attributes of resources
+```
+Resources:
+    EC2Instance:
+        Type: "AWS::EC2::Instance"
+        Properties:
+            ImageId: ami-xxx
+            InstanceType: t2.micro
+    NewVolume:
+        Type: "AWS::EC2::Volume""
+        Condition: CreateProdResources
+        Properties:
+            Size: 100
+            AvailabilityZone:
+                !GetAtt EC2Instance.AvailabilityZone
+```
+* Fn::FindInMap
+    * Return value of a mapping
+* Fn::ImportValue
+    * Import values that are exported from other templates
+* Fn::Join
+    * Join values with a delimiter
+```
+!Join [ ":", [a, b, c ] ] => a:b:c
+```
+* Fn::Sub
+    * Substitute value with string (substitute values)
+```
+!Sub
+    - String
+    - { Var1Name: Var&Value, Var2Name: Var2Value }
+```
+
+# Rollbacks
+
+* When creating: By default everything is rollback if stack fails to be created
+* When update: if fails, rollback to previous state
+* Can change options to not rollback all stack but only failed components
+
+# ChangeSets
+
+* Know in advance what will happen
+* Allow to view changes before it happens
+* ChangeSets won't say if update will be successfull
+
+# Nested stacks
+
+* Stacks that are parts of other stacks
+* Allow isolate repeated patterns/common components in separate stack and call them from other stacks
+* To update nested stack, update parent
+
+## Cross vs Nested stacks
+
+* Cross stacks
+    * When stacks have different lifecycle
+    * Use outputs and import
+    * Example: when need to pass export values to many stacks like VPC id
+* Nested stacks
+    * When components must be re-used
+
+# StackSets
+
+* Create, update, delete stacks accross multiple accounts and regions
+* Administrator account can create stack sets
+* Trusted accounts to launch create update and delete
+* If you update a stackset, all stacks are updates
+
+# CloudFormation Drift
+
+* CloudFormation does not protect agains manuel configuration changes (someone can do that)
+* Theses are called drift because they drift from templates
+* Use CloudFormation drift to detect them (beware, not resources support it yet)
