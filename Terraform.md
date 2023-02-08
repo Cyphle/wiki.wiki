@@ -77,6 +77,30 @@ Installation : https://developer.hashicorp.com/terraform/downloads
 
 * Via file layout: pour de la prod. Séparation forte envtre environnements
 
+## Data sources
+
+* Les data sources permettent de récupérer des informations d'AWS
+```
+data "aws_vpc" "default_vpc" {
+  default = true
+}
+
+data "aws_subnets" "subnets_in_default_vpc" {
+  filter {
+    name   = "vpc-id"
+    values = [data.aws_vpc.default_vpc.id]
+  }
+}
+```
+
+## Remote state
+
+* Permet de récupérer les state files d'autres Terraform
+
+## Environment variables
+
+* Pour passer des variables d'environnement à un script Terraform, il faut prefix le nom de la variable par TF_VAR_<nom_de_la_variable_terraform>
+
 ## Notes
 
 * Modules are used to reuse Terraform code
