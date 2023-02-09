@@ -96,6 +96,17 @@ data "aws_subnets" "subnets_in_default_vpc" {
 ## Remote state
 
 * Permet de récupérer les state files d'autres Terraform
+```
+data "terraform_remote_state" "dbcredentials" {
+  backend = "s3"
+
+  config = {
+    buckuet = <bucket_name>
+    key = "stage-data-stores/mysql/terraform.tfstate"
+    region = "eu-west-3"
+   }
+}
+```
 
 ## Environment variables
 

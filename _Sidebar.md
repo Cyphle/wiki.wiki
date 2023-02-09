@@ -31,6 +31,9 @@
 * [CodeStar](https://github.com/Cyphle/wiki/wiki/AWS_CodeStar)
 * [CodeGuru](https://github.com/Cyphle/wiki/wiki/AWS_CodeGuru)
 * [CloudFormation](https://github.com/Cyphle/wiki/wiki/AWS_CloudFormation)
+* [CloudWatch](https://github.com/Cyphle/wiki/wiki/AWS_CloudWatch)
+* [X-Ray](https://github.com/Cyphle/wiki/wiki/AWS_XRay)
+* [CloudTrail](https://github.com/Cyphle/wiki/wiki/AWS_CloudTrail)
 
 # [Terraform](https://github.com/Cyphle/wiki/wiki/Terraform)
 
