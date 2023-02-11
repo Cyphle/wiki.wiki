@@ -35,7 +35,7 @@
 * [X-Ray](https://github.com/Cyphle/wiki/wiki/AWS_XRay)
 * [CloudTrail](https://github.com/Cyphle/wiki/wiki/AWS_CloudTrail)
 * [CloudTrail](https://github.com/Cyphle/wiki/wiki/AWS_EventBridge)
-* [SQS - Simple Queue Service](https://github.com/Cyphle/wiki/wiki/AWS_SQS)
+* [SQS - Simple Queuing Service](https://github.com/Cyphle/wiki/wiki/AWS_SQS)
 
 # [Terraform](https://github.com/Cyphle/wiki/wiki/Terraform)
 
@@ -50,8 +50,8 @@
 
 # Cheat sheets
 
-* [Linux](https://github.com/Cyphle/wiki/wiki/Linux)
-* [Vim](https://github.com/Cyphle/wiki/wiki/Vim)
-* [IntelliJ](https://github.com/Cyphle/wiki/wiki/IntelliJ)
-* [Visual Code](https://github.com/Cyphle/wiki/wiki/VisualCode)
-* [Github Markdown](https://github.com/Cyphle/wiki/wiki/Markdown-Cheat-Sheet)
+* [Linux](https://github.com/Cyphle/wiki/wiki/CheatSheet_Linux)
+* [Vim](https://github.com/Cyphle/wiki/wiki/CheatSheet_Vim)
+* [IntelliJ](https://github.com/Cyphle/wiki/wiki/CheatSheet_IntelliJ)
+* [Visual Code](https://github.com/Cyphle/wiki/wiki/CheatSheet_VisualCode)
+* [Github Markdown](https://github.com/Cyphle/wiki/wiki/CheatSheet_Markdown)
