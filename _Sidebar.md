@@ -39,6 +39,7 @@
 
 # [Terraform](https://github.com/Cyphle/wiki/wiki/Terraform)
 
+* [Resources](https://github.com/Cyphle/wiki/wiki/Terraform_Resources)
 * [Commandes](https://github.com/Cyphle/wiki/wiki/Terraform_Commands)
 * [State & Remote State](https://github.com/Cyphle/wiki/wiki/Terraform_States)
 * [State Isolation](https://github.com/Cyphle/wiki/wiki/Terraform_Isolation)
