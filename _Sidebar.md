@@ -35,6 +35,7 @@
 * [X-Ray](https://github.com/Cyphle/wiki/wiki/AWS_XRay)
 * [CloudTrail](https://github.com/Cyphle/wiki/wiki/AWS_CloudTrail)
 * [CloudTrail](https://github.com/Cyphle/wiki/wiki/AWS_EventBridge)
+* [SQS - Simple Queue Service](https://github.com/Cyphle/wiki/wiki/AWS_SQS)
 
 # [Terraform](https://github.com/Cyphle/wiki/wiki/Terraform)
 
