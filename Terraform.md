@@ -57,6 +57,12 @@ Installation : https://developer.hashicorp.com/terraform/downloads
 ``` terraform workspace select <workspace_name> ```
 * Bascule sur le workspace workspace_name
 
+### Terraform console
+``` terraform console ```
+* Permet de tester des fonction
+* Récupérer l'état des infra
+* En lecture seule
+
 ## State
 
 * Les fichiers .tfstate conservent l'état courant des infras gérées par Terraform. 
@@ -111,6 +117,11 @@ data "terraform_remote_state" "dbcredentials" {
 ## Environment variables
 
 * Pour passer des variables d'environnement à un script Terraform, il faut prefix le nom de la variable par TF_VAR_<nom_de_la_variable_terraform>
+
+## Quelques fonctions utiles
+
+* format(<format>, ...<args>): formate les <args> selon le <format>
+* tempaltefile(<path>, <vars>): lit le <path> et affiche le rendu et utilise <vars> pour remplacer les placeholders ${...}
 
 ## Notes
 

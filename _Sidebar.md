@@ -34,6 +34,7 @@
 * [CloudWatch](https://github.com/Cyphle/wiki/wiki/AWS_CloudWatch)
 * [X-Ray](https://github.com/Cyphle/wiki/wiki/AWS_XRay)
 * [CloudTrail](https://github.com/Cyphle/wiki/wiki/AWS_CloudTrail)
+* [CloudTrail](https://github.com/Cyphle/wiki/wiki/AWS_EventBridge)
 
 # [Terraform](https://github.com/Cyphle/wiki/wiki/Terraform)
 
