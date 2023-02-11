@@ -5,19 +5,7 @@
 * Initialise le projet avec les informations du provider utilisé dans les scripts
 * Paramètres
     * -backend-config=<file>: permet de passer une configuration partielle de backend
-* La configuration des backends ne permet pas l'utilisation de variables. Solution
-    * Utiliser des partial configurations
-    * Ne pas mettre certains paramètres et les passer via -backend-config command line arguments when calling terraform init
-    * Exemple
-        - backend.hcl
-        ```
-        bucket = "s3_bucket_name"
-        region = "aws_region"
-        dynamodb_table = "table_name"
-        encrypt = true
-        ```
-        - Then use terraform init -backend-config=backend.hcl
-    * Une autre solution est d'utiliser Terragrunt
+* Configure les backends, installe les providers et télécharge les modules
 
 ### Terraform plan
 ``` terraform plan ```
