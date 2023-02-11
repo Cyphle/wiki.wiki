@@ -32,7 +32,7 @@ Service that allows:
 * Store logs
 * Log groups: name, usually an application
 * log stream: instances with application / log files / containres
-* Log expieration policy (never expires, 30 days, ...)
+* Log expiration policy (never expires, 30 days, ...)
 * Can be sent to:
     * S3
     * Kineses Data Stream
