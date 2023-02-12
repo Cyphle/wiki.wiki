@@ -36,6 +36,8 @@
 * [CloudTrail](https://github.com/Cyphle/wiki/wiki/AWS_CloudTrail)
 * [CloudTrail](https://github.com/Cyphle/wiki/wiki/AWS_EventBridge)
 * [SQS - Simple Queuing Service](https://github.com/Cyphle/wiki/wiki/AWS_SQS)
+* [SNS - Simple Notification Service](https://github.com/Cyphle/wiki/wiki/AWS_SNS)
+* [Kinesis](https://github.com/Cyphle/wiki/wiki/AWS_Kinesis)
 
 # [Terraform](https://github.com/Cyphle/wiki/wiki/Terraform)
 
