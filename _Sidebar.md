@@ -2,7 +2,7 @@
 
 # [AWS](https://github.com/Cyphle/wiki/wiki/AWS)
 
-## Account
+Account
 * [Budget](https://github.com/Cyphle/wiki/wiki/AWS_Budget)
 * [Security Groups](https://github.com/Cyphle/wiki/wiki/AWS_SecurityGroups)
 * [Quotas](https://github.com/Cyphle/wiki/wiki/AWS_Quotas)
