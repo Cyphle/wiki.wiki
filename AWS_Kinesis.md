@@ -42,7 +42,7 @@
         * Scale based on observed throughput peak during last 30 days
         * Pay per stream per hour & data in/out per GB
 
-# Security
+## Security
 
 * Control access with IAM policies
 * Encryption with HTTPS and KMS
