@@ -2,39 +2,60 @@
 
 # [AWS](https://github.com/Cyphle/wiki/wiki/AWS)
 
-* [IAM](https://github.com/Cyphle/wiki/wiki/AWS_IAM)
+## Account
 * [Budget](https://github.com/Cyphle/wiki/wiki/AWS_Budget)
-* [EC2 - Elastic Cloud Computing](https://github.com/Cyphle/wiki/wiki/AWS_EC2)
 * [Security Groups](https://github.com/Cyphle/wiki/wiki/AWS_SecurityGroups)
-* [EBS - Elastic Block Storage](https://github.com/Cyphle/wiki/wiki/AWS_EBS)
+* [Quotas](https://github.com/Cyphle/wiki/wiki/AWS_Quotas)
+
+## Security
+* [IAM](https://github.com/Cyphle/wiki/wiki/AWS_IAM)
+
+## Server
+* [EC2 - Elastic Cloud Computing](https://github.com/Cyphle/wiki/wiki/AWS_EC2)
 * [AMI - Amazon Machine Image](https://github.com/Cyphle/wiki/wiki/AWS_AMI)
-* [EFS - Elastic File Storage](https://github.com/Cyphle/wiki/wiki/AWS_EFS)
 * [ELB - Elastic Load Balancer](https://github.com/Cyphle/wiki/wiki/AWS_ELB)
 * [ASG - Auto Scaling Group](https://github.com/Cyphle/wiki/wiki/AWS_ASG)
 * [ENI - Elastic Network Interface](https://github.com/Cyphle/wiki/wiki/AWS_ENI)
-* [RDS - Relational Database Service](https://github.com/Cyphle/wiki/wiki/AWS_RDS)
-* [ElastiCache](https://github.com/Cyphle/wiki/wiki/AWS_ElastiCache)
+* [CloudFront](https://github.com/Cyphle/wiki/wiki/AWS_CloudFront)
+
+## Réseau
 * [Route 53](https://github.com/Cyphle/wiki/wiki/AWS_Route53)
 * [VPC - Virtual Private Cloud](https://github.com/Cyphle/wiki/wiki/AWS_VPC)
+
+## Stockage
+* [EBS - Elastic Block Storage](https://github.com/Cyphle/wiki/wiki/AWS_EBS)
+* [EFS - Elastic File Storage](https://github.com/Cyphle/wiki/wiki/AWS_EFS)
+* [RDS - Relational Database Service](https://github.com/Cyphle/wiki/wiki/AWS_RDS)
+* [ElastiCache](https://github.com/Cyphle/wiki/wiki/AWS_ElastiCache)
 * [S3 - Simple Storage Service](https://github.com/Cyphle/wiki/wiki/AWS_S3)
+
+## Développement
 * [CLI](https://github.com/Cyphle/wiki/wiki/AWS_CLI)
-* [Quotas](https://github.com/Cyphle/wiki/wiki/AWS_Quotas)
 * [API Request Signing](https://github.com/Cyphle/wiki/wiki/AWS_APIRequestSigning)
-* [CloudFront](https://github.com/Cyphle/wiki/wiki/AWS_CloudFront)
+
+## Container
 * [ECS - Elastic Container Service](https://github.com/Cyphle/wiki/wiki/AWS_ECS)
 * [ECR - Elastic Container Registry](https://github.com/Cyphle/wiki/wiki/AWS_ECR)
 * [EKS - Elastic Kubernetes Service](https://github.com/Cyphle/wiki/wiki/AWS_EKS)
+
+## Infra as code
 * [Beanstalk](https://github.com/Cyphle/wiki/wiki/AWS_Beanstalk)
+* [CloudFormation](https://github.com/Cyphle/wiki/wiki/AWS_CloudFormation)
+
+## CI/CD & process
 * [CICD](https://github.com/Cyphle/wiki/wiki/AWS_CICD)
 * [CodeCommit](https://github.com/Cyphle/wiki/wiki/AWS_CodeCommit)
 * [CodeArtifact](https://github.com/Cyphle/wiki/wiki/AWS_CodeArtifact)
 * [CodeStar](https://github.com/Cyphle/wiki/wiki/AWS_CodeStar)
 * [CodeGuru](https://github.com/Cyphle/wiki/wiki/AWS_CodeGuru)
-* [CloudFormation](https://github.com/Cyphle/wiki/wiki/AWS_CloudFormation)
+
+## Monitoring
 * [CloudWatch](https://github.com/Cyphle/wiki/wiki/AWS_CloudWatch)
 * [X-Ray](https://github.com/Cyphle/wiki/wiki/AWS_XRay)
 * [CloudTrail](https://github.com/Cyphle/wiki/wiki/AWS_CloudTrail)
 * [EventBridge](https://github.com/Cyphle/wiki/wiki/AWS_EventBridge)
+
+## Messaging
 * [SQS - Simple Queuing Service](https://github.com/Cyphle/wiki/wiki/AWS_SQS)
 * [SNS - Simple Notification Service](https://github.com/Cyphle/wiki/wiki/AWS_SNS)
 * [Kinesis](https://github.com/Cyphle/wiki/wiki/AWS_Kinesis)
