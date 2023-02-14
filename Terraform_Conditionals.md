@@ -25,3 +25,35 @@ resource "aws_iam_user" "example" {
 * Terraform identifie les resources par leur index donc si un élément est supprimé, les resources seront shiftées et la resource supprimée sera la dernière avec chaque élément n+1 remplaçant n avec n l'index du supprimé. Comme pour Terraform les resources sont immutables, elles seront toutes supprimées à partir de n et recréées
 
 ### for_each
+* Allow to create copies of
+  * Resource
+```
+resource "<PROVIDER>_<TYPE>" "<NAME>" {
+  for_each = <COLLECTION>
+
+  [CONFIG...]
+}
+```
+  * Inline block within a resource
+```
+dynamic "<VAR_NAME>" {
+  for_each = <COLLECTION>
+
+  content {
+    [CONFIG...]
+  }
+}
+```
+  * Module
+```
+module "users" {
+  source = "../../../modules/landing-zone/iam-user"
+
+  for_each = toset(var.user_names)
+  user_name = each.value
+}
+```
+* Iterate through set or map (lists are not supported)
+* Access each.key and each.value
+* Output map with keys == each.key and not list as with count
+* Comme on obtient une map, si une entrée est suppriéme au milieu du set, cela ne créé pas de shift des autres contrairement à count
