@@ -33,6 +33,7 @@ Stockage
 Développement
 * [CLI](https://github.com/Cyphle/wiki/wiki/AWS_CLI)
 * [API Request Signing](https://github.com/Cyphle/wiki/wiki/AWS_APIRequestSigning)
+* [Lambda](https://github.com/Cyphle/wiki/wiki/AWS_Lambda)
 
 Container
 * [ECS - Elastic Container Service](https://github.com/Cyphle/wiki/wiki/AWS_ECS)
