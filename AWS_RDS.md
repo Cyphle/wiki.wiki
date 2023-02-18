@@ -30,6 +30,7 @@ Pour Relational Database Service
 * Il y a une option free tier pour s'entrainer
 * For high availability, active multi AZ.
 * Multi AZ is synchronous and read replicas are asynchronous
+* RDS run in VPC
 
 ## RDS Aurora
 * Storage automatically grows in increments of 10Gb

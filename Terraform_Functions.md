@@ -15,3 +15,4 @@ ARRAY[<INDEX>]
 ```
 length(<ARRAY>)
 ```
+* upper(<VALUE>)

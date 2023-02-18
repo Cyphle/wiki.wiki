@@ -1,8 +1,6 @@
-# Terraform conditionals
+# Terraform Loops
 
-## Loops
-
-### count
+## count
 * All resources have the parameter count to tell how many times to create resource
 ```
 variable "user_names" {
@@ -24,7 +22,7 @@ resource "aws_iam_user" "example" {
 * Ne peut pas être utilisé pour les inline blocks
 * Terraform identifie les resources par leur index donc si un élément est supprimé, les resources seront shiftées et la resource supprimée sera la dernière avec chaque élément n+1 remplaçant n avec n l'index du supprimé. Comme pour Terraform les resources sont immutables, elles seront toutes supprimées à partir de n et recréées
 
-### for_each
+## for_each
 * Allow to create copies of
   * Resource
 ```
@@ -57,3 +55,32 @@ module "users" {
 * Access each.key and each.value
 * Output map with keys == each.key and not list as with count
 * Comme on obtient une map, si une entrée est suppriéme au milieu du set, cela ne créé pas de shift des autres contrairement à count
+
+## for
+* Syntaxe pour une liste
+```
+[for <ITEM> in <LIST> : <OUTPUT> [if [CONDITION]]]
+```
+* Syntaxe pour une map
+```
+[for <KEY>, <VALUE> in <MAP> : <OUTPUT>]
+```
+* Il est possible de filtrer sur un critère comme les list comprehension de Python
+* Pour output une map
+```
+{for <ITEM> in <LIST> : <OUTPUT> => <OUTPUT_VALUE>}
+
+{for <KEY>, <VALUE> in <MAP> : <OUTPUT_KEY> => <OUTPUT_VALUE>}
+```
+
+## for String Directive
+* Une String directive permet d'utiliser des éléments de contrôle dans une chaîne de caractères
+```
+%{...}
+```
+* Syntaxe
+```
+%{for <ITEM> in <COLLECTION>}<BODY>%{endfor}
+
+%{for <INDEX>, <ITEM> in <COLLECTION>}<BODY>%{endfor}
+```

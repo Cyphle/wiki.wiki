@@ -72,7 +72,7 @@ Messaging
 * [Input, output, Data source](https://github.com/Cyphle/wiki/wiki/Terraform_Data)
 * [Quelques fonctions](https://github.com/Cyphle/wiki/wiki/Terraform_Functions)
 * [Modules](https://github.com/Cyphle/wiki/wiki/Terraform_Modules)
-* [Conditionals](https://github.com/Cyphle/wiki/wiki/Terraform_Conditionals)
+* [Loops](https://github.com/Cyphle/wiki/wiki/Terraform_Loops)
 
 
 # Kubernetes

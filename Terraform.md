@@ -13,3 +13,17 @@ Installation : https://developer.hashicorp.com/terraform/downloads
     * path.module: chemin du filesystem du module où l'expression est définie
     * path.root: chemin du filesystem du root module
     * path.cwd: chemin du filesystem du dossier courant
+* Pour rajouter un/des tags communs sur toutes les ressources, utiliser l'inline block default_tags (sauf pour les resources n'acceptant pas les tags et aws_autoscaling_group qui ne prend pas le default_tag)
+```
+provider "aws" {
+    region = "eu-west-3"
+
+    # Tags to apply to all AWS resources by default
+    default_tags {
+        tags = {
+            Owner = "team-foo"
+            ManagedBy = "Terraform"
+        }
+    }
+}
+```
