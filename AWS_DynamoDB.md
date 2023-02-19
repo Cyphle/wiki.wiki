@@ -138,7 +138,7 @@
 
 ## Indexes
 * Local secondary Index (LSI)
-    * Alternative sort key (additional sort key)
+    * Alternative sort key (additional sort key). Not alternate of attribute to make them primary key, use global index
     * Index key with String, number or binary
     * Up to 5 LSI per table
     * Must be defined at table creation
