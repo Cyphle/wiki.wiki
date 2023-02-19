@@ -33,7 +33,7 @@ def lambda_handler(event, context):
     ...
 ```
 
-## Integration
+# Integration
 * Integration with for example
     * API Gateway: create REST api to invoke lambda
     * Kinesis
@@ -46,7 +46,7 @@ def lambda_handler(event, context):
     * SQS
     * Cognito
 
-## Languages
+# Languages
 * NodeJS
 * Python
 * Java 8+
@@ -56,7 +56,7 @@ def lambda_handler(event, context):
 * Ruby
 * Custom runtime API (like Rust)
 
-## Load Balancing
+# Load Balancing
 * With ALB
     * To expose lambda as an HTTP endpoint, can use ALB or API Gateway
     * Lambda must be registered in a target group
@@ -65,7 +65,7 @@ def lambda_handler(event, context):
         * It is a setting on ALB
         * Exemple: http://example.com?name=foo&name=bar will send { "name": ["foo", "bar"]}
 
-## Synchronous & Asynchronous
+# Synchronous & Asynchronous
 * Synchronous invocations
     * When using CLI, SDK, API Gateway, Application load balancer, cloudfront, ...
     * Error must by handled by cliend side (retries, exponential backoff, etc)
@@ -75,7 +75,7 @@ def lambda_handler(event, context):
     * If error, retries 3 times 1min after and 2min after
     * Can define DLQ (SNS or SQS), lambda sends events to SNS ou SQS
 
-## At Edge
+# At Edge
 * Deploy lambda with CloudFront CDN
 * Can modify response and request
     * Viewer request: request sent to cloud front
@@ -94,19 +94,19 @@ def lambda_handler(event, context):
     * User priorization
     * User tracking and analytics
 
-## CloudWatch Events/EventBridge
+# CloudWatch Events/EventBridge
 * Lambda needs role to write to CloudWatch logs
 * To integrate, examples
     * A cron (ex: every 1hour perform a task)
     * CodePipeline set EventBridge Rule to launch a task
 
-## S3 Event notification
+# S3 Event notification
 * S3 can send events to 
     * SNS and fan-out pattern
     * SQS to invoke lambda
     * Directly lambda (asynchronous)
 
-## Lambda Event Source Mapping
+# Lambda Event Source Mapping
 * Apply to
     * Kinesis Data Streams
     * SQS & SQS FIFO
@@ -136,7 +136,7 @@ def lambda_handler(event, context):
     * With standard queues: up to 60 more instances and up to 1000 batches
     * With FIFO queue: scale == number of message groups
 
-## Lambda destination
+# Lambda destination
 * Send the result of asynchronous invokation (success and fail) to
     * SQS
     * SNS
@@ -148,7 +148,7 @@ def lambda_handler(event, context):
     * Avoid blocking treatment
 * Prefer destination instead of DLQ (allow more destination)
 
-## Permissions
+# Permissions
 * Attach IAM role to lambda to access resources and services
     * AWSLambda... policies can be used
 * When using event source mapping must use an execution role to read event data
@@ -164,10 +164,10 @@ def lambda_handler(event, context):
     * Role to allow lambda to access resources
     * Resources based policies to allow other resource to invoke lambda
 
-## Environment variables
+# Environment variables
 * Can be encrypted with KMS
 
-## Logs & Monitoring
+# Logs & Monitoring
 * Logs are stored in CloudWatch logs. Make sure lambda has execution role with IAM policy to write in CloudWatch
 * Logs
     * Invocations
@@ -183,7 +183,7 @@ def lambda_handler(event, context):
     * Add role to use X-Ray
     * Set environment variables to communicate with X-Ray
 
-## Lambda in VPC
+# Lambda in VPC
 * By default are launched outside VPC (in AWS owned VPC), so cannot access resources in VPC (RDS, ElastiCache, ELB, ...)
 * Can access internet and other services outside VPC like DynamoDB
 * But can configure the VPC and subnet IDS and Security group
@@ -194,7 +194,7 @@ def lambda_handler(event, context):
     * To give internet, deploy in private subnet and give internet with Net Gateway/Instance in public subnet which talks to internet gateway in public subnet (use route tables)
     * Then to access DynamoDB can access using internet or privately with VPC endpoint
 
-## Performance
+# Performance
 * RAM: 
     * From 128Mb to 10Gb in 1mb increments 
     * The more RAM, the more vCPU. At 1792Mb get 1 vCPU, after that need to use multi threading to benefit it
@@ -220,7 +220,7 @@ def get_user_handler(event, context):
     return user
 ```
 
-## Concurrency
+# Concurrency
 * Up to 1000 concurrent executions. Open a request ticket to have more
 * Can be limit with "reserved concurrency". Set a function level for example 50 concurrent executions
 * Each invocation over the limit trigger a "Throttle"
@@ -239,38 +239,38 @@ def get_user_handler(event, context):
     * Can use application auto scaling to manage concurrency (schedule or target utilization)
 * Can reserve concurrency to set concurrency in advance
 
-## Dependencies
+# Dependencies
 * Need to install the packages with the code and zip it together and upload zip to lambda if less than 50Mb else use S3 first
 * Native libraries work
 * AWS SDK comes by default
 
-## Lambda and CloudFormation
+# Lambda and CloudFormation
 * To create with CloudFormation
     * Inline: put code in the definition of template
     * Through S3: refer the zip (bucket, full path, version)
     * Through S3 to deploy in multiple accounts: add bucket policies
 
-## Lambda layers
+# Lambda layers
 * Allow to
     * Create custom runtimes (ex: C++ and Rust)
     * Externalize dependencies to reuse
 * Similar to Docker layer   
 
-## Container images
+# Container images
 * Can deploy lambda from container images up to 10Gb from ECR
 * Base image has to contain Lambda Runtime API
 * Some base images: NodeJS, Python, Java, .NET, Go, Ruby
 * Can create own image
 * Can test image locally using Lambda Runtime Interface Emulator
 
-## Versions and Alias
+# Versions and Alias
 * Lambda supports versions and aliases of version
 * Aliases are pointers to versions
 * Aliases can be used to create like 'dev' and 'prod' aliases and move the pointer to stable functions without changing definition of version used
 * Aliases can enable canary deployment by assigning wieghts to lambda functions
 * Alias cannot reference alias
 
-## Lambda & CodeDeploy
+# Lambda & CodeDeploy
 * CodeDeploy can automate deployment
 * Can automate traffic shift for lambda aliases: progressive deployment
 * Feature is integrated within SAM framework
@@ -281,7 +281,7 @@ def get_user_handler(event, context):
 * Rollbackups
     * Can create Pre & Post traffic hooks to check health
 
-## Limits
+# Limits
 * Limits are per region
 * Execution limits:
     * Memory: 128Mb to 10Gb with 1Mb increments
@@ -296,7 +296,7 @@ def get_user_handler(event, context):
     * Use /tmp to load other files at startup
     * Env var 4Kb max
 
-## Best practices
+# Best practices
 * Perform heavy-duty work outside of handler (like DB connections, pulling dependencies)
 * Sensitive values use KMS
 * Minimize deployment package size to its runtime necessities

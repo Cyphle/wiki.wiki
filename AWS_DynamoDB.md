@@ -3,7 +3,7 @@
 * Serverless column database. Do not manage server.
 * Column database like Cassandra, meaning dynamic columns (columns do not have to exist for all rows)
 
-## Notes
+# Notes
 * Scale horizontally
 * Highly available, replication accross multiple AZ
 * Distributed database
@@ -30,7 +30,7 @@
     * Provisioned (has free tier)
 * Can only query on primary key (or composite primary key) or on indexes
 
-## DynamoDB WCU & RCU
+# DynamoDB WCU & RCU
 * Read/Write capacity modes
     * Control how to anage table capacity
     * Provisioned mode (default)
@@ -85,7 +85,7 @@
             * Distribute parition keys as much as possible
             * If RCU issue, can use DynamoDB Accelerator (DAX)
 
-## API
+# API
 * PutItem
     * Create a new item or fully replace item with same primary key
     * Consume WCU
@@ -136,7 +136,7 @@
     * Up to 16Mb of data
     * Items are retrieved in parallel
 
-## Indexes
+# Indexes
 * Local secondary Index (LSI)
     * Alternative sort key (additional sort key). Not alternate of attribute to make them primary key, use global index
     * Index key with String, number or binary
@@ -160,7 +160,7 @@
         * Uses WCU and RCU of main table
         * No special consideration for throttling
 
-## PartiQL
+# PartiQL
 * Use SQL-like syntax to manipulate tables
 * Supports (some but not all)
     * Insert
@@ -169,13 +169,13 @@
     * Delete
 * Support batch operations
 
-## Optimistic locking
+# Optimistic locking
 * Feature called "Conditional Writes"
 * Strategy to ensure an item has not changed before update/delete -> optimistic locking
 * Each item has an attribute that act as a version number
 * Example: update only if version = 1
 
-## DAX: DynamoDB Accelerator
+# DAX: DynamoDB Accelerator
 * Fully managed, highly available, seamless in memory cache
 * Microseconds latency
 * Compatible with existing, no modification required
@@ -192,7 +192,7 @@
     * With ElastiCache
         * For calculated results like aggregations, sums
 
-## DynamoDB Stream
+# DynamoDB Stream
 * Ordered stream of item level modifications in a table (create/update/delete)
 * Stream records can be
     * Sent to Kinesis Data Stream
@@ -215,7 +215,7 @@
 * It is not retroactive, stream populated only after activation
 * For lambda, need to use Event Source Mapping to be invoked synchronously
 
-## TTL: Time to live
+# TTL: Time to live
 * Automatically delete items after an expiry timestamp (in Unix Epoch timestamp)
 * Does not consume WCU
 * Effective delete is within 48 hours (can be configured) of expiration (first expire and then delete)
@@ -227,7 +227,7 @@
     * Regulatory
 * Set TTL on the column name which has to be a timestamp
 
-## CLI
+# CLI
 * --projection-expression: to retrieve subset of attributes
 * --filter-expression: filter items
 * Pagination options
@@ -235,7 +235,7 @@
     * --max-items: max number of items to show and return NextToken
     * --starting-token: specify last NextToken to retrieve next set of items
 
-## Transactions
+# Transactions
 * Coordinated, all or nothing operations (add/update/delete) to multiple items across multiple tables
 * Gives ACID properties: Atomicity, Consistency, Isolation and Durability
 * Read modes
@@ -251,7 +251,7 @@
     * TransactGetItems
     * TransactWriteItems
 
-## Session state cache
+# Session state cache
 * Can use DynamoDB to store appication session state
 * vs ElastiCache
     * ElastiCache is in-memory
@@ -264,7 +264,7 @@
 * vs S3
     * S3 has higher latency, not meant for small objects
 
-## Partition strategy (Write sharding)
+# Partition strategy (Write sharding)
 * Example: 
     * candidate A and candidate B to vote
     * if candidate_id has partition key => two partitions

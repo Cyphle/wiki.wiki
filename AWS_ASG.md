@@ -5,7 +5,6 @@ Pour Auto sclaing group
 Resource permettant de scaler automatiquement d'autres ressources comme les EC2 en fonction de critères
 
 # Notes
-
 * Automatic registering to ELB
 * Are free. Pay only for underlying resources
 * Can terminate instances if ELB see unhealthy

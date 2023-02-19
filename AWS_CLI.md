@@ -11,7 +11,7 @@ Command line interface s'appuyant sur Python et la librairie associée
     * Run STS GetSessionToken : aws sts get-session-token --serial-number <mfa> --token-code <code-from-mfa-device> --duration-seconds XXX
     * Create a new profile with information received with entry aws_session_token
 
-## AWS CLI Credentials Provider Chain
+# AWS CLI Credentials Provider Chain
 * CLI will look for credential in this order
     * Command line options region, output and profile
     * Environment variables AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY

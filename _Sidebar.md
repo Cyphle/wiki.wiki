@@ -10,6 +10,8 @@ Account
 
 Security
 * [IAM](https://github.com/Cyphle/wiki/wiki/AWS_IAM)
+* [API Request Signing](https://github.com/Cyphle/wiki/wiki/AWS_APIRequestSigning)
+* [API Request Signing](https://github.com/Cyphle/wiki/wiki/AWS_APIRequestSigning)
 
 Server
 * [EC2 - Elastic Cloud Computing](https://github.com/Cyphle/wiki/wiki/AWS_EC2)
@@ -35,6 +37,7 @@ Développement
 * [CLI](https://github.com/Cyphle/wiki/wiki/AWS_CLI)
 * [API Request Signing](https://github.com/Cyphle/wiki/wiki/AWS_APIRequestSigning)
 * [Lambda](https://github.com/Cyphle/wiki/wiki/AWS_Lambda)
+* [API Gateway](https://github.com/Cyphle/wiki/wiki/AWS_APIGateway)
 
 Container
 * [ECS - Elastic Container Service](https://github.com/Cyphle/wiki/wiki/AWS_ECS)
