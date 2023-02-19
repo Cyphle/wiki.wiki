@@ -1,12 +1,10 @@
-# AWS
-
-Pour Amazon Web Services.
+# AWS - Amazon Web Services
 
 Ici se trouvent des notes sur ce qu'est AWS. Notes prisent lors des formations
 * AWS Solution Architecte Associate (SAA)
 * AWS Developer
 
-## How to AWS
+## A journey with AWS to deploy a web application
 
 Quelques clés pour utiliser AWS:
 1. Considération à avoir pour la création d'applications web (développement, infra, industrialisation, sécurité)
