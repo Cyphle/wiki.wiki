@@ -29,6 +29,7 @@ Stockage
 * [RDS - Relational Database Service](https://github.com/Cyphle/wiki/wiki/AWS_RDS)
 * [ElastiCache](https://github.com/Cyphle/wiki/wiki/AWS_ElastiCache)
 * [S3 - Simple Storage Service](https://github.com/Cyphle/wiki/wiki/AWS_S3)
+* [DynamoDB](https://github.com/Cyphle/wiki/wiki/AWS_DynamoDB)
 
 Développement
 * [CLI](https://github.com/Cyphle/wiki/wiki/AWS_CLI)
