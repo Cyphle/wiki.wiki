@@ -11,7 +11,6 @@ Account
 Security
 * [IAM](https://github.com/Cyphle/wiki/wiki/AWS_IAM)
 * [API Request Signing](https://github.com/Cyphle/wiki/wiki/AWS_APIRequestSigning)
-* [API Request Signing](https://github.com/Cyphle/wiki/wiki/AWS_APIRequestSigning)
 
 Server
 * [EC2 - Elastic Cloud Computing](https://github.com/Cyphle/wiki/wiki/AWS_EC2)
