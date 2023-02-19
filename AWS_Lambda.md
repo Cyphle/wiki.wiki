@@ -3,7 +3,6 @@
 * Serverless execution of small code (functions)
 
 # Notes
-
 * Serverless: do not manage server, just deploy code
 * Serverless in AWS:
     * Lambda
@@ -244,3 +243,62 @@ def get_user_handler(event, context):
 * Need to install the packages with the code and zip it together and upload zip to lambda if less than 50Mb else use S3 first
 * Native libraries work
 * AWS SDK comes by default
+
+## Lambda and CloudFormation
+* To create with CloudFormation
+    * Inline: put code in the definition of template
+    * Through S3: refer the zip (bucket, full path, version)
+    * Through S3 to deploy in multiple accounts: add bucket policies
+
+## Lambda layers
+* Allow to
+    * Create custom runtimes (ex: C++ and Rust)
+    * Externalize dependencies to reuse
+* Similar to Docker layer   
+
+## Container images
+* Can deploy lambda from container images up to 10Gb from ECR
+* Base image has to contain Lambda Runtime API
+* Some base images: NodeJS, Python, Java, .NET, Go, Ruby
+* Can create own image
+* Can test image locally using Lambda Runtime Interface Emulator
+
+## Versions and Alias
+* Lambda supports versions and aliases of version
+* Aliases are pointers to versions
+* Aliases can be used to create like 'dev' and 'prod' aliases and move the pointer to stable functions without changing definition of version used
+* Aliases can enable canary deployment by assigning wieghts to lambda functions
+* Alias cannot reference alias
+
+## Lambda & CodeDeploy
+* CodeDeploy can automate deployment
+* Can automate traffic shift for lambda aliases: progressive deployment
+* Feature is integrated within SAM framework
+* Progressive deployment strategies
+    * Linear: grow traffic every N minutes
+    * Canary: try X percent then 100%
+    * AllAtOnce
+* Rollbackups
+    * Can create Pre & Post traffic hooks to check health
+
+## Limits
+* Limits are per region
+* Execution limits:
+    * Memory: 128Mb to 10Gb with 1Mb increments
+    * More memory -> more CPU
+    * Maxmimum execution time: 900s (15min)
+    * Env variable max 4Kb max
+    * Disak capacity /tmp: 512Mb to 10Gb
+    * 1000 concurrent executions
+* Deployment limits:
+    * Compressed: 50Mb
+    * Uncompressed: 250Mb (code + dependencies)
+    * Use /tmp to load other files at startup
+    * Env var 4Kb max
+
+## Best practices
+* Perform heavy-duty work outside of handler (like DB connections, pulling dependencies)
+* Sensitive values use KMS
+* Minimize deployment package size to its runtime necessities
+* Use layers
+* Avoir recursive code: recursive lambda (lambda calling itself)
