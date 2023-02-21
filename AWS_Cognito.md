@@ -10,7 +10,7 @@ AWS Identity Provider (IDP)
     * Provide AWS credentials to users to access resources
     * Integration with Cognito User Pools as identity provider
 * Cognito Sync
-    * Synchronize data from devide to Cognito
+    * Synchronize data from other user databases to Cognito
     * Deprecated and replaced by AppSync
 
 # Cognito User Pools (CUP)
