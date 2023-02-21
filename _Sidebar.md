@@ -38,6 +38,8 @@ Développement
 * [Lambda](https://github.com/Cyphle/wiki/wiki/AWS_Lambda)
 * [API Gateway](https://github.com/Cyphle/wiki/wiki/AWS_APIGateway)
 * [SAM - Serverless Application Model](https://github.com/Cyphle/wiki/wiki/AWS_SAM)
+* [CDK - Cloud Development Kit](https://github.com/Cyphle/wiki/wiki/AWS_CDK)
+* [Cognito](https://github.com/Cyphle/wiki/wiki/AWS_Cognito)
 
 Container
 * [ECS - Elastic Container Service](https://github.com/Cyphle/wiki/wiki/AWS_ECS)
