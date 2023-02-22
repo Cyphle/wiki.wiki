@@ -9,7 +9,7 @@ Account
 * [Quotas](https://github.com/Cyphle/wiki/wiki/AWS_Quotas)
 
 Security
-* [IAM](https://github.com/Cyphle/wiki/wiki/AWS_IAM)
+* [IAM & STS](https://github.com/Cyphle/wiki/wiki/AWS_IAM_STS)
 * [API Request Signing](https://github.com/Cyphle/wiki/wiki/AWS_APIRequestSigning)
 
 Réseau
