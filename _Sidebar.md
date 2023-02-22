@@ -12,17 +12,10 @@ Security
 * [IAM](https://github.com/Cyphle/wiki/wiki/AWS_IAM)
 * [API Request Signing](https://github.com/Cyphle/wiki/wiki/AWS_APIRequestSigning)
 
-Server
-* [EC2 - Elastic Cloud Computing](https://github.com/Cyphle/wiki/wiki/AWS_EC2)
-* [AMI - Amazon Machine Image](https://github.com/Cyphle/wiki/wiki/AWS_AMI)
-* [ELB - Elastic Load Balancer](https://github.com/Cyphle/wiki/wiki/AWS_ELB)
-* [ASG - Auto Scaling Group](https://github.com/Cyphle/wiki/wiki/AWS_ASG)
-* [ENI - Elastic Network Interface](https://github.com/Cyphle/wiki/wiki/AWS_ENI)
-* [CloudFront](https://github.com/Cyphle/wiki/wiki/AWS_CloudFront)
-
 Réseau
 * [Route 53](https://github.com/Cyphle/wiki/wiki/AWS_Route53)
 * [VPC - Virtual Private Cloud](https://github.com/Cyphle/wiki/wiki/AWS_VPC)
+* [ENI - Elastic Network Interface](https://github.com/Cyphle/wiki/wiki/AWS_ENI)
 
 Stockage
 * [EBS - Elastic Block Storage](https://github.com/Cyphle/wiki/wiki/AWS_EBS)
@@ -40,15 +33,23 @@ Développement
 * [SAM - Serverless Application Model](https://github.com/Cyphle/wiki/wiki/AWS_SAM)
 * [CDK - Cloud Development Kit](https://github.com/Cyphle/wiki/wiki/AWS_CDK)
 * [Cognito](https://github.com/Cyphle/wiki/wiki/AWS_Cognito)
+* [Step Functions](https://github.com/Cyphle/wiki/wiki/AWS_StepFunctions)
+* [CloudFront](https://github.com/Cyphle/wiki/wiki/AWS_CloudFront)
+* [AppSync](https://github.com/Cyphle/wiki/wiki/AWS_AppSync)
+* [Amplify](https://github.com/Cyphle/wiki/wiki/AWS_Amplify)
 
 Container
 * [ECS - Elastic Container Service](https://github.com/Cyphle/wiki/wiki/AWS_ECS)
 * [ECR - Elastic Container Registry](https://github.com/Cyphle/wiki/wiki/AWS_ECR)
 * [EKS - Elastic Kubernetes Service](https://github.com/Cyphle/wiki/wiki/AWS_EKS)
 
-Infra as code
+Infrastructure
 * [Beanstalk](https://github.com/Cyphle/wiki/wiki/AWS_Beanstalk)
 * [CloudFormation](https://github.com/Cyphle/wiki/wiki/AWS_CloudFormation)
+* [EC2 - Elastic Cloud Computing](https://github.com/Cyphle/wiki/wiki/AWS_EC2)
+* [AMI - Amazon Machine Image](https://github.com/Cyphle/wiki/wiki/AWS_AMI)
+* [ELB - Elastic Load Balancer](https://github.com/Cyphle/wiki/wiki/AWS_ELB)
+* [ASG - Auto Scaling Group](https://github.com/Cyphle/wiki/wiki/AWS_ASG)
 
 CI/CD & process
 * [CICD](https://github.com/Cyphle/wiki/wiki/AWS_CICD)
