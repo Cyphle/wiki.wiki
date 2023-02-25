@@ -16,6 +16,33 @@
 * To test policies : 
 	* use AWS policy simulator
 	* Use the CLI : --dry-run on some commands (ex : aws ec2 run-instances --dry-run --image-id ami-ID --instance-type t2.micro) to decode authorization errors use STS aws decode or add DecodeAuthorizationMessages permission in STS or sts decode-authorization-message command
+* Authorization model, evaluation of policies
+	1. If htere's an explicit DENy, decision deny
+	2. If there's an ALLOw, decision ALLOW
+	3. Else deny
+* IAM policies & S3 bucket policies
+	* IAM policies are attached to users, roles, groups
+	* S3 bucket poclicies are attached to buckets
+	* When evaluating if user can perform something on a bucket, it is union of IAM policies and S3 bucket policies
+	* Example 1: IAM role attached to EC2 authorizes RW + nothing on bucket => authorize RW
+	* Example 2: IAM role attached to EC2 authorizes RW + S3 policy explicit deny to the IAM role => deny
+	* Example 3: IAM role attached to EC2 no bucket permissions + S3 policy allow RW => allow
+	* Example 4: IAM role attached to EC2 explicit deny + S3 policy explicit RW => deny
+* Dynamic Policies with IAM
+	* Use case: how to assign each user a /home/<user> folder in S3 bucket?
+		* Option 1: Create IAM policy allowing each user to access his /home 
+		* Option 2: Use dynamic policy by using policy variable `${variable}` (ex: ${aws:username})
+* Inline vs Managed policies
+	* AWS Managed policy: created & maintained by AWS
+	* Customer manager policy: created by user
+	* Inline policy: string one-to-one between policy and principal. Assigned directly to principal (AWS user)
+* Granting a user permissions to pass a role to an AWS service
+	* To configure many AWS services, must pass an IAM role to the service
+	* Need IAM permission iam:PassRole
+	* Often comes with iam:GetRole to view role being passed
+	* Roles can only be passed to what their trust allows
+		* A trust policy for the role that allows the service to assume the role
+		* Target service needs to assume the role to use the source service
 
 # STS
 * STS : Security Token Service

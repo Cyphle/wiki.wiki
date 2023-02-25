@@ -11,6 +11,11 @@ Account
 Security
 * [IAM & STS](https://github.com/Cyphle/wiki/wiki/AWS_IAM_STS)
 * [API Request Signing](https://github.com/Cyphle/wiki/wiki/AWS_APIRequestSigning)
+* [AWS Directory Services](https://github.com/Cyphle/wiki/wiki/AWS_AD)
+* [KMS & CloudHSM - Key Management Service & Hardware security module](https://github.com/Cyphle/wiki/wiki/AWS_KMS_CloudHSM)
+* [SSM Parameter Store](https://github.com/Cyphle/wiki/wiki/AWS_SSM)
+* [Secret Manager](https://github.com/Cyphle/wiki/wiki/AWS_SecretManager)
+* [Other security](https://github.com/Cyphle/wiki/wiki/AWS_OtherSecurity)
 
 Réseau
 * [Route 53](https://github.com/Cyphle/wiki/wiki/AWS_Route53)

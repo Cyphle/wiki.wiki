@@ -21,6 +21,7 @@ CD : Continuous deploymet
 
 # CodeBuild
 
+* Is outside VPC but can specify a VPC
 * Building and testing code (aka Jenkins)
 * Source can be CodeCommit, S3, Github, BitBucket
 * Build instructions in file buildspec.yml. File must be at the root of project
