@@ -15,6 +15,7 @@ Security
 * [KMS & CloudHSM - Key Management Service & Hardware security module](https://github.com/Cyphle/wiki/wiki/AWS_KMS_CloudHSM)
 * [SSM Parameter Store](https://github.com/Cyphle/wiki/wiki/AWS_SSM)
 * [Secret Manager](https://github.com/Cyphle/wiki/wiki/AWS_SecretManager)
+* [ACM - Amazon Certificate Manager](https://github.com/Cyphle/wiki/wiki/AWS_ACM)
 * [Other security](https://github.com/Cyphle/wiki/wiki/AWS_OtherSecurity)
 
 Réseau
@@ -42,6 +43,10 @@ Développement
 * [CloudFront](https://github.com/Cyphle/wiki/wiki/AWS_CloudFront)
 * [AppSync](https://github.com/Cyphle/wiki/wiki/AWS_AppSync)
 * [Amplify](https://github.com/Cyphle/wiki/wiki/AWS_Amplify)
+* [SES - Simple Email Service](https://github.com/Cyphle/wiki/wiki/AWS_SES)
+* [OpenSearch](https://github.com/Cyphle/wiki/wiki/AWS_OpenSearch)
+* [Athena](https://github.com/Cyphle/wiki/wiki/AWS_Athena)
+* [AppConfig](https://github.com/Cyphle/wiki/wiki/AWS_AppConfig)
 
 Container
 * [ECS - Elastic Container Service](https://github.com/Cyphle/wiki/wiki/AWS_ECS)
@@ -73,6 +78,7 @@ Messaging
 * [SQS - Simple Queuing Service](https://github.com/Cyphle/wiki/wiki/AWS_SQS)
 * [SNS - Simple Notification Service](https://github.com/Cyphle/wiki/wiki/AWS_SNS)
 * [Kinesis](https://github.com/Cyphle/wiki/wiki/AWS_Kinesis)
+* [MSK - Managed Streaming for Kafka](https://github.com/Cyphle/wiki/wiki/AWS_MSK)
 
 
 # [Terraform](https://github.com/Cyphle/wiki/wiki/Terraform)
