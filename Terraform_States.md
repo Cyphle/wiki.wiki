@@ -4,7 +4,6 @@
 * Afin de travailler en équipe et qu'il n'y ait pas de conflits avec les states, il faut paramétrer un backend Terraform partagé où sont stockés les états.
 
 # Backend
-
 * Un backend permet de stocker les fichiers .tfstate contenant les states dans une source déportée comme S3
 * La configuration des backends ne permet pas l'utilisation de variables. Solution
     * Utiliser des partial configurations
@@ -21,7 +20,6 @@
     * Une autre solution est d'utiliser Terragrunt
 
 # Remote state
-
 * Permet de récupérer les state files d'autres Terraform
 ```
 data "terraform_remote_state" "dbcredentials" {
