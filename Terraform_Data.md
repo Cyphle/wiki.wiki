@@ -44,7 +44,7 @@ local.<NAME>
 
 ## Data sources
 
-* Les data sources permettent de récupérer des informations d'AWS
+* Les data sources permettent de récupérer des informations d'AWS et d'appliquer des opérations dessus (filtrage, paramétrage, ...)
 ```
 data "aws_vpc" "default_vpc" {
   default = true

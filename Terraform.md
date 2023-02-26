@@ -27,3 +27,23 @@ provider "aws" {
     }
 }
 ```
+* Pour utiliser des strings multilines, il est possible d'utiliser EOF
+```
+output "for_directive_index_if" {
+    value = <<EOF
+    %{ for i, name in var.names }
+        ${ name }%{ if i < length(var.names) - 1 }, %{ endif }
+    %{ endfor }
+    EOF
+}
+```
+* Utiliser le signe `~`pour trim avant et après le signe. Example
+```
+output "for_directive_index_if" {
+    value = <<EOF
+    %{~ for i, name in var.names ~}
+        ${ name }%{ if i < length(var.names) - 1 }, %{ endif }
+    %{~ endfor ~}
+    EOF
+}
+```

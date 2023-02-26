@@ -91,6 +91,7 @@ Messaging
 * [Quelques fonctions](https://github.com/Cyphle/wiki/wiki/Terraform_Functions)
 * [Modules](https://github.com/Cyphle/wiki/wiki/Terraform_Modules)
 * [Loops](https://github.com/Cyphle/wiki/wiki/Terraform_Loops)
+* [Conditionals](https://github.com/Cyphle/wiki/wiki/Terraform_Conditionals)
 
 
 # Kubernetes
